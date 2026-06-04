@@ -72,6 +72,8 @@
 - 插件支持工作流、智能体、MCP服务
 ![插件参数说明](https://cloudpan-1257929529.cos.ap-guangzhou.myqcloud.com/plugin_intro.png)
 
+支持OpenClaw接入，一键批量管理账号
+
 - 系统内提供了单独的API接口文档和主流编程语言的demo，方便进行二次开发。
 
 ### 9. 云端手机能力
@@ -115,4 +117,5 @@
 
 ## 系统试用
 ![企业微信](https://github.com/Admin6016/xhs_matrix_system/blob/main/wx2.jpg)
-商务合作微信: admin6016 备注来意
+
+商务合作微信: admin6016 备注来意和平台
